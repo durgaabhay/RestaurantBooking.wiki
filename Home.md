@@ -20,7 +20,12 @@ Customer Route - A new customer is added to the customer table and a table is as
 Tables: 
 1. AdminTable - Columns(username,password,role)
 2. Customertable - Columns(UserName,phoneNumber,Seats)
-3. ReservationTable - Columns(UserName,PhoneNumber,Seats,TableName,Duration,)
+3. ReservationTable - Columns(UserName,PhoneNumber,Seats,TableName,Duration)
+
+SMS Feature For Customers:
+1. Customers will receive a message when their table is ready.
+2. Customers can also make a booking through SMS. The customers will be asked a series of questions and will be expected to send an SMS to make a booking.
+3. Customers can cancel a reservation by sending an SMS to the designated number, the booking made by the customer will be cancelled from the database.
 
 
 
