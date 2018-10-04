@@ -2,7 +2,7 @@ Welcome to the Restaurant Booking wiki!
 
 Description: This is a mobile/tablet based restaurant reservation application. Customers make a reservation in a restaurant. The restaurant maintains a client/server app to log incoming customers and manage their tables.
 
-Features: This app is utilized by the restaurant folks where they get the user's details such as Name, phone number, number of seats etc and makes the booking. If a table is available immediately a table is allocated to the user. Otherwise the customer is placed in a queue, and an SMS is sent to the user thanking him/her for the patience and they will be notified when a table is available. The customer can also make a booking through SMS.A series of questions will be asked from the customer to make the booking.Customers can cancel a reservation by sending an SMS to the designated number, the booking made by the customer will be cancelled from the database.Customers will receive a message when their table is ready.
+Features: This app is utilized by the restaurant folks where they get the user's details such as Name, phone number, number of seats etc and makes the booking. If a table is available immediately a table is allocated to the user. Otherwise the customer is placed in a queue, and an SMS is sent to the user thanking him/her for the patience and they will be notified when a table is available. The customer can also make a booking through SMS. A series of questions will be asked from the customer to make the booking.Customers can cancel a reservation by sending an SMS to the designated number, the booking made by the customer will be cancelled from the database.Customers will receive a message when their table is ready.
 Android UI Screens:
 User Login(Screen 1) - In this case the users are the restaurant users who will be booking reservations for the customers. The user roles will be front desk/manager. Both these roles will be able to make a reservation. But only the manager will be able to view statistics of the reservations made on a given day.
 Based on the user who has logged in the options available on the next screen will vary.
@@ -15,14 +15,15 @@ Customer Route - A new customer is added to the customer table and a table is as
 
 Technology: This application needs a UI element and a server API. The UI element is build using Android and the server API is built using Node JS. The targeting database is MongoDB. The SMS gateway used will be the Twilio.
 
-Tables: 
-1. AdminTable - Columns(username,password,role)
-2. Customertable - Columns(UserName,phoneNumber,Seats)
-3. ReservationTable - Columns(UserName,PhoneNumber,Seats,TableName,Duration)
+Database Schema: 
+1. Admin Table - Columns(username,password,role)
+2. Customer Table - Columns(User Name,Phone Number,Seats,Time Checked In,Time Checked Out, Time in Queue Check-in)
+3. Reservation Table - Columns(User Name,Phone Number,Seats,Table Name,Duration)
 
-Work Assignment
+Work Assignment Roles
 
-Android Application - Developing screens, Reflecting responses appropriately on the screens and firing events - Alay Chaniyara
+Android Application - Developing screens, Reflecting responses appropriately on screens & firing events - Alay Chaniyara
+
 Node JS - Inserting, updating and deleting records and scheduling messages to customers. - Durga Abayakumar
 
 
