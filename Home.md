@@ -1,0 +1,26 @@
+Welcome to the Restaurant Booking wiki!
+
+Description: Restaurant seating reservation app. This app is used by restaurants to register customers who are looking for seating though a mobile app. The customers should be alerted through a sms when a table is available for them, in addition the customers should be able to check on their status and estimated waiting time also through SMS. The app should also provide an admin portal to monitor the status of the reservations.
+
+Design Elements:
+
+This application needs a UI element and a server API. The UI element is build using Android application and the server API is built using Node JS. The targeting database is MongoDB. The SMS gateway used will be the Twilio.
+
+Android UI Screens:
+User Login(Screen 1) - In this case the users are the restaurant users who will be booking reservations for the customers. The user roles will be front desk/manager. Both these roles will be able to make a reservation. But only the manager will be able to view statistics of the reservations made on a given day.
+Based on the user who has logged in the options available on the next screen will vary.
+(Make a Reservation)Screen 2 - Customer information is entered and the table is booked for the customer. If a table is not available immediately, the customer is asked to wait and a message is fired to the customer's mobile number indicating the estimated wait time.
+(Statistics)Screen 3 - This view is available only for a manager role. This screen lists the number if users who have logged in on that particular day.
+(View Tables) Screen 4 - This screen displays the list of tables that is full with the designated customer name. When a customer leaves the table, the front desk clears the table on the app, this frees the table in the DB.
+
+Server API:
+Admin Route - Admin user details can be fed through Postman and their roles can be assigned.
+Customer Route - A new customer is added to the customer table and a table is assigned.
+
+Tables: 
+1. AdminTable - Columns(username,password,role)
+2. Customertable - Columns(UserName,phoneNumber,Seats)
+3. ReservationTable - Columns(UserName,PhoneNumber,Seats,TableName,Duration,)
+
+
+
