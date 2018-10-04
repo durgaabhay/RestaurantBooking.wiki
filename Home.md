@@ -1,6 +1,6 @@
 Welcome to the Restaurant Booking wiki!
 
-Description: Restaurant seating reservation app. This app is used by restaurants to register customers who are looking for seating though a mobile app. The customers should be alerted through a sms when a table is available for them, in addition the customers should be able to check on their status and estimated waiting time also through SMS. The app should also provide an admin portal to monitor the status of the reservations.
+Description: This is a mobile/tablet based restaurant reservation application. In an ideal scenario a customer visits a restaurant and makes a booking. This app is utilized by the restaurant folks where they get the user's details such as Name, phone number, number of seats etc and makes the booking. If a table is available immediately a table is allocated to the user. Otherwise the customer is placed in a queue, and an SMS is sent to the user thanking him/her for the patience and they will be notified when a table is available. The customer can also make a booking through SMS.A series of questions will be asked from the customer to make the booking.Customer can cancel a reservation through SMS.
 
 Design Elements:
 
